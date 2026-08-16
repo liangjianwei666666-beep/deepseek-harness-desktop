@@ -93,16 +93,9 @@ pnpm run dev:desktop
 可选择常用的平台参与讨论，交流使用问题、插件开发和项目进展。
 
 <table>
-  <thead>
-    <tr>
-      <th align="center">微信群</th>
-      <th align="center">QQ群</th>
-    </tr>
-  </thead>
   <tbody>
     <tr>
-      <td align="center"><img src="assets/community-wechat-group.png" alt="DeepSeek Harness Desktop 微信群二维码" width="180" height="180"></td>
-      <td align="center"><img src="assets/community-qq-group.jpg" alt="DeepSeek Harness Desktop QQ群二维码" width="180" height="180"></td>
+      <td align="center"><img src="assets/community-wechat-personal.png" alt="微信二维码" width="180" height="180"></td>
     </tr>
   </tbody>
 </table>

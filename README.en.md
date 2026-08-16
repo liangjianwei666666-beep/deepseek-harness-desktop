@@ -93,16 +93,9 @@ pnpm run dev:desktop
 Choose whichever platform you prefer to discuss usage, plugin development, and project updates.
 
 <table>
-  <thead>
-    <tr>
-      <th align="center">WeChat Group</th>
-      <th align="center">QQ Group</th>
-    </tr>
-  </thead>
   <tbody>
     <tr>
-      <td align="center"><img src="assets/community-wechat-group.png" alt="DeepSeek Harness Desktop WeChat group QR code" width="180" height="180"></td>
-      <td align="center"><img src="assets/community-qq-group.jpg" alt="DeepSeek Harness Desktop QQ group QR code" width="180" height="180"></td>
+      <td align="center"><img src="assets/community-wechat-personal.png" alt="WeChat QR code" width="180" height="180"></td>
     </tr>
   </tbody>
 </table>
